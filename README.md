@@ -1,4 +1,6 @@
-# calculadora IMC
+>2026 - 1o semestre
+>
+# Calculadora IMC
 
 projeto desenvolvido com **HTML, css e javaScripit**com o objetivo de eleborar uma calculadora que calcula o IMC
 o projeto inclui ocss e manipulação de campos vi js
